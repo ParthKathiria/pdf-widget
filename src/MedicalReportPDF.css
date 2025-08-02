@@ -1,0 +1,156 @@
+.report-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+.report-container {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.report-header {
+  background-color: #334155;
+  color: white;
+  padding: 16px;
+}
+
+.report-header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.report-title {
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-large {
+  width: 64px;
+  height: 64px;
+  color: #9ca3af;
+  margin-bottom: 16px;
+}
+
+.btn-generate,
+.btn-approve,
+.btn-reject,
+.btn-download {
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-generate {
+  background-color: #2563eb;
+  color: white;
+}
+
+.btn-generate:hover {
+  background-color: #1e40af;
+}
+
+.btn-approve {
+  background-color: #16a34a;
+  color: white;
+}
+
+.btn-approve:hover {
+  background-color: #15803d;
+}
+
+.btn-reject {
+  background-color: #dc2626;
+  color: white;
+}
+
+.btn-reject:hover {
+  background-color: #b91c1c;
+}
+
+.btn-download {
+  background-color: #2563eb;
+  color: white;
+  margin-top: 8px;
+}
+
+.btn-download:hover {
+  background-color: #1e40af;
+}
+
+.report-body {
+  padding: 24px;
+}
+
+.report-placeholder {
+  text-align: center;
+  padding: 48px 0;
+}
+
+.report-subtitle {
+  font-size: 18px;
+  color: #4b5563;
+  margin-bottom: 12px;
+}
+
+.report-note {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.report-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pdf-viewer {
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.approval-section {
+  text-align: center;
+}
+
+.approved-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: #dcfce7;
+  color: #15803d;
+  border-radius: 9999px;
+  margin-bottom: 16px;
+}
+
+.approved-text {
+  font-weight: 500;
+}
